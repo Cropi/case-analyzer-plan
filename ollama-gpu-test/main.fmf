@@ -1,0 +1,21 @@
+description: Smoke test for RamaLama AI server with NVIDIA GPU acceleration
+contact: Attila Lakatos <alakatos@redhat.com>
+test: ./runtest.sh
+framework: beakerlib
+require+:
+  - beakerlib
+  - dnf-plugins-core
+  - curl
+environment:
+    SSO_OFFLINE_TOKEN: /root/.customer-portal-token
+    SERVICE_ACCOUNT_JSON: /root/gcp-project-082609-b142e640673e.json
+    SPREADSHEET_NAME: RHEL Case Analysis Report
+    WORKSHEET_NAME: sep-2025
+    START_DATE: "2025-09-10"
+    END_DATE: "2025-09-10"
+    PRODUCT: "Red Hat Enterprise Linux"
+duration: 30m
+enabled: true
+tag:
+  - GPU
+  - AI

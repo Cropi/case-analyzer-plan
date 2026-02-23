@@ -1,0 +1,15 @@
+summary:
+    Ollama GPU smoke test
+
+discover:
+    how: fmf
+    test:
+        - /ollama-gpu-test
+
+prepare:
+  - how: ansible
+    playbook:
+        - plans/copy-secrets.yml
+
+execute:
+    how: tmt
